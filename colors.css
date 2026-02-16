@@ -1,0 +1,17 @@
+:root {
+    --main-color: rgb(27, 28, 31);
+    --accent-color: rgb(32, 32, 39);
+    --text-color: rgb(255,255,255);
+    --dark-text-color: rgb(200,200,200);
+}
+
+@font-face {
+    font-family: MainFont;
+    src: url("GlacialIndifference-Regular.otf");
+    font-weight: normal;
+}
+@font-face {
+    font-family: MainFont;
+    src: url("GlacialIndifference-Bold.otf");
+    font-weight: bold;
+}

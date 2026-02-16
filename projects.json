@@ -1,0 +1,24 @@
+[
+    {
+        "active": true,
+        "image": "images/altzone.png",
+        "title": "Alt-Zone Webpages",
+        "desc": "Team project I was a part of. I fixed bugs, reworked old things and made the first version of a brand new collectibles page. The link points to the page I made.",
+        "link": "https://altzone.fi/en/collections/furniture",
+        "link_text": "Visit my part"
+    },{
+        "image": "images/game0.png",
+        "title": "Solo Game Project",
+        "desc": "Solo game project for school with 2 months of time. Godot Engine used as the game engine.",
+        "link": "#",
+        "link_text": "Play here",
+        "code_link": "#"
+    }, {
+        "active": true,
+        "image": "images/fanikauppa.png",
+        "title": "Solo React Project",
+        "desc": "Single page store school project. Made in react.",
+        "link": "https://juho236.github.io/react-builds/fanikauppa/",
+        "link_text": "Visit"
+    }
+]

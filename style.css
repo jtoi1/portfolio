@@ -1,0 +1,14 @@
+:root {
+    color: var(--text-color);
+    font-family: MainFont, sans-serif;
+}
+body {
+    background-color: var(--main-color);
+}
+
+h1 {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
