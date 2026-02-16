@@ -3,6 +3,7 @@
     --accent-color: rgb(32, 32, 39);
     --text-color: rgb(255,255,255);
     --dark-text-color: rgb(200,200,200);
+    --link-color: rgb(254,128,129);
 }
 
 @font-face {
